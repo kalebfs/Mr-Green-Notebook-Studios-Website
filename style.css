@@ -593,6 +593,31 @@ h2 {
         cursor: default;
     }
 
+    /* OPEN LINK BUTTON */
+
+.download-button.open-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: var(--accent);
+    color: var(--button-text);
+    border: 1px solid var(--accent);
+    transition: .2s ease;
+}
+
+.download-button.open-link:hover {
+    background: var(--button-hover);
+    border-color: var(--button-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px var(--brand-shadow);
+}
+
+.download-button.open-link::after {
+    content: "?";
+    font-size: 16px;
+}
+
 /* ADMIN LOGIN AND UPDATE EDITOR */
 
 .updates-toolbar {

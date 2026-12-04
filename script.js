@@ -153,6 +153,7 @@ const translations = {
         comingSoonDownload: "Em breve",
         unavailable: "Não disponível",
         viewDetails: "Ver detalhes"
+        openLink: "Abrir link",
     },
 
     en: {
@@ -227,6 +228,7 @@ const translations = {
         comingSoonDownload: "Coming Soon",
         unavailable: "Not available",
         viewDetails: "View Details"
+        openLink: "Open Link",
     }
 };
 
@@ -274,6 +276,20 @@ const projects = [
             en: "A horror remake project currently in development."
         }
     },
+    
+{
+    name: "Granny Rebirth",
+    type: "remakes",
+    icon: "",
+    tag: "Remake",
+    image: "images/granny-rebirth.jpg",
+    externalLink: "https://gamejolt.com/games/gc1rebirth/1124755",
+    desc: {
+        pt: "Granny renasceu! desta vez tendo novas mecanicas, items e nova area! (com um novo personagem customizado! slenderman contendo inclusive outros novos personagems!)",
+        en: "Granny rebirthed! this time having new mechanics, items and new area! (with a new custom enemy! slenderman, contaning also another new characters!)"
+    }
+},
+
     {
         name: "Momo Horror Game Escape House Reunion",
         type: "games",
@@ -1160,7 +1176,7 @@ function createDownloadButton(platform, url) {
 
     const link = document.createElement("a");
 
-    link.className = "download-button";
+    link.className = "download-button open-link";
     link.href = url;
     link.textContent =
         `${platform} — ${translate("download")}`;
@@ -1171,6 +1187,7 @@ function createDownloadButton(platform, url) {
 /* =========================
    PROJECT DETAILS
 ========================= */
+
 
 function openProject(index) {
     const project = projects[index];
@@ -1200,10 +1217,23 @@ function openProject(index) {
 
     dialogDownloads.replaceChildren();
 
-    dialogDownloads.append(
-        createDownloadButton("PC", project.pc),
-        createDownloadButton("Mobile", project.mobile)
-    );
+    if (project.externalLink) {
+        const link = document.createElement("a");
+
+        link.className = "download-button";
+        link.href = project.externalLink;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = translate("openLink");
+
+        dialogDownloads.appendChild(link);
+
+    } else {
+        dialogDownloads.append(
+            createDownloadButton("PC", project.pc),
+            createDownloadButton("Mobile", project.mobile)
+        );
+    }
 
     if (!dialog.open) {
         dialog.showModal();
