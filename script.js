@@ -152,7 +152,7 @@ const translations = {
         download: "Download",
         comingSoonDownload: "Em breve",
         unavailable: "Não disponível",
-        viewDetails: "Ver detalhes"
+        viewDetails: "Ver detalhes",
         openLink: "Abrir link",
     },
 
@@ -227,7 +227,7 @@ const translations = {
         download: "Download",
         comingSoonDownload: "Coming Soon",
         unavailable: "Not available",
-        viewDetails: "View Details"
+        viewDetails: "View Details",
         openLink: "Open Link",
     }
 };
@@ -1220,7 +1220,7 @@ function openProject(index) {
     if (project.externalLink) {
         const link = document.createElement("a");
 
-        link.className = "download-button";
+        link.className = "download-button open-link";
         link.href = project.externalLink;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
