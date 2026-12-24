@@ -243,7 +243,7 @@ const projects = [
     icon: "",
     tag: "Mod",
     image: "images/baldi-basics-holiday.jpg",
-    externalLink: "https://gamejolt.com/games/gc1rebirth/1124755",
+    externalLink: "https://gamebanana.com/mods/762847",
     desc: {
         pt: "Baldi e seus amigos convidaram voce para ceia de natal! voce aceitaria ir?",
         en: "Baldi and his friends invited you to the christmas dinner! would you accept to go?"
@@ -270,6 +270,7 @@ const projects = [
         image: "images/baldi-mods.jpg",
         pc: "https://github.com/kalebfs/Mr-Green-Notebook-Studios-Website/releases/download/V1.6/baldi_s_basics_remagined_v16.rar",
         mobile: "NEVER",
+        externalLink: "https://gamebanana.com/wips/95852",
         desc: {
             pt: "Uma nova experiência de Baldi’s Basics com modificadores.",
             en: "A new Baldi’s Basics experience with modifiers."
@@ -1237,8 +1238,9 @@ function openProject(index) {
         link.textContent = translate("openLink");
 
         dialogDownloads.appendChild(link);
+    }
 
-    } else {
+    if (project.pc || project.mobile) {
         dialogDownloads.append(
             createDownloadButton("PC", project.pc),
             createDownloadButton("Mobile", project.mobile)
