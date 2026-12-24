@@ -245,8 +245,8 @@ const projects = [
     image: "images/baldi-basics-holiday.jpg",
     externalLink: "https://gamejolt.com/games/gc1rebirth/1124755",
     desc: {
-        pt: "Granny renasceu! desta vez tendo novas mecanicas, items e nova area! (com um novo personagem customizado! slenderman contendo inclusive outros novos personagems!)",
-        en: "Granny rebirthed! this time having new mechanics, items and new area! (with a new custom enemy! slenderman, contaning also another new characters!)"
+        pt: "Baldi e seus amigos convidaram voce para ceia de natal! voce aceitaria ir?",
+        en: "Baldi and his friends invited you to the christmas dinner! would you accept to go?"
     }
 },
     {
