@@ -329,6 +329,7 @@ const projects = [
     tag: "Bug Clicker",
     image: "images/mr-green-clicker.jpg",
     pc: "https://github.com/kalebfs/Mr-Green-Notebook-Studios-Website/releases/download/BugClickerType/Mr-Green-Notebook.cvclk",
+    mobile: "NEVER"
     desc: {
         pt: "Um clicker Bug Clicker desenvolvido pelo estúdio.",
         en: "A Bug Clicker clicker developed by the studio."
