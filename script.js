@@ -86,6 +86,7 @@ const translations = {
         navMods: "Mods",
         navRemakes: "Remakes",
         navGames: "Jogos",
+        navBugClickers: "Bug Clickers",
         navVideos: "Vídeos",
         videosTitle: "Vídeos",
         videosIntro: "Todos os vídeos do nosso canal no YouTube.",
@@ -114,6 +115,9 @@ const translations = {
 
         gamesTitle: "Jogos",
         gamesIntro: "Conheça os jogos originais desenvolvidos pelo estúdio.",
+
+        bugClickersTitle: "Bug Clickers",
+        bugClickersIntro: "Conheça os clickers Bug Clicker desenvolvidos pelo estúdio.",
 
         updatesTitle: "Atualizações",
         updatesIntro: "Novidades, anúncios e registros do desenvolvimento.",
@@ -161,6 +165,7 @@ const translations = {
         navMods: "Mods",
         navRemakes: "Remakes",
         navGames: "Games",
+        navBugClickers: "Bug Clickers",
         navVideos: "Videos",
         videosTitle: "Videos",
         videosIntro: "All videos from our YouTube channel.",
@@ -189,6 +194,9 @@ const translations = {
 
         gamesTitle: "Games",
         gamesIntro: "Discover original games developed by the studio.",
+
+        bugClickersTitle: "Bug Clickers",
+        bugClickersIntro: "Discover the Bug Clicker clickers developed by the studio.",
 
         updatesTitle: "Updates",
         updatesIntro: "News, announcements and development logs.",
@@ -314,6 +322,18 @@ const projects = [
             en: "An original horror game developed by the studio."
         }
     }
+    {
+    name: "Mr Green Notebook Bug Clicker",
+    type: "bugclickers",
+    icon: "",
+    tag: "Bug Clicker",
+    image: "images/mr-green-clicker.jpg",
+    pc: "https://github.com/kalebfs/Mr-Green-Notebook-Studios-Website/releases/download/BugClickerType/Mr-Green-Notebook.cvclk",
+    desc: {
+        pt: "Um clicker Bug Clicker desenvolvido pelo estúdio.",
+        en: "A Bug Clicker clicker developed by the studio."
+    }
+}
 ];
 
 /* =========================
@@ -358,6 +378,7 @@ const validPages = [
     "mods",
     "remakes",
     "games",
+    "bugclickers",
     "videos",
     "updates",
     "posts",
@@ -1155,6 +1176,11 @@ function renderProjects() {
         "gamesGrid",
         indexedProjects.filter(item => item.project.type === "games")
     );
+
+    renderGrid(
+    "bugClickersGrid",
+    indexedProjects.filter(item => item.project.type === "bugclickers")
+);
 }
 
 /* =========================
