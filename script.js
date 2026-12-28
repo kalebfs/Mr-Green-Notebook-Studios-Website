@@ -321,7 +321,7 @@ const projects = [
             pt: "Um jogo original de terror desenvolvido pelo estúdio.",
             en: "An original horror game developed by the studio."
         }
-    }
+    },
     {
     name: "Mr Green Notebook Bug Clicker",
     type: "bugclickers",
